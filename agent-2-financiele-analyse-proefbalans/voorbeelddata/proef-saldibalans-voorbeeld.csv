@@ -1,0 +1,28 @@
+Rekeningnr;Omschrijving;Saldo huidig boekjaar;Saldo vorig boekjaar
+0100;Bedrijfsgebouwen;450000;450000
+0110;Afschrijving bedrijfsgebouwen;-90000;-72000
+0200;Inventaris;65000;58000
+0210;Afschrijving inventaris;-38000;-29000
+1000;Voorraden;122000;95000
+1300;Debiteuren;186500;151000
+1600;Vooruitbetaalde kosten;12500;9800
+1900;Kas;1250;900
+1910;Bank;74300;112400
+0500;Aandelenkapitaal;-100000;-100000
+0510;Algemene reserve;-215000;-190000
+0520;Onverdeeld resultaat;-38400;-25000
+1400;Crediteuren;-98700;-84200
+1500;Te betalen BTW;-24100;-19600
+1550;Nog te verwerken posten;-73050;-4200
+1700;Langlopende lening;-160000;-180000
+1750;Kortlopend deel lening;-20000;-20000
+1800;Rekening-courant directie;15300;3100
+8000;Omzet;-940000;-812000
+8100;Kostprijs omzet;410000;352000
+4000;Personeelskosten;285000;248000
+4300;Huisvestingskosten;42000;39500
+4400;Verkoopkosten;38000;29000
+4600;Algemene kosten;51000;41000
+4700;Telefoon- en communicatiekosten;8200;6900
+4900;Afschrijvingskosten;27000;22000
+5000;Rentelasten;9200;10100
